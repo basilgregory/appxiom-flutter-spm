@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppxiomCore",
-            url: "https://appxiom-objc.s3.us-west-1.amazonaws.com/production/appxiom-flutter-core/2.1.1/AppxiomCore.xcframework.zip",
-            checksum: "342c79758bf0721a04a1a85352ae053c6140ffe57a5ac7cc3e2bc73b23ddae6d"
+            url: "https://appxiom-objc.s3.us-west-1.amazonaws.com/production/appxiom-flutter-core/2.1.2/AppxiomCore.xcframework.zip",
+            checksum: "fb0eb91cb266c50e56ffb8ac3b659ea2cb8127fb2f5d67d2db3eaf0c710157ba"
         )
     ]
 )
